@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "kisim"
+version = "0.2.0"
+description = "Run KiCad schematics or plain ngspice netlists from Python and read signals by name"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["numpy", "matplotlib", "spicelib"]
+
+[project.optional-dependencies]
+control = ["control"]      # Result.loop(): loop gain as a python-control FRD
+debug = ["ptpython"]       # debug(): nicer interactive prompt (falls back to a plain one)
+examples = ["scipy"]
+
+[tool.setuptools]
+py-modules = ["kisim"]

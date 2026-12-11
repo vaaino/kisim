@@ -1,0 +1,5 @@
+* RC low-pass: 5 V step into 1 kohm + 100 nF
+V1 vin 0 PWL(0 0 1n 5)
+R1 vin vout 1k
+C1 vout 0 100n
+.end

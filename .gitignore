@@ -1,0 +1,29 @@
+# simulation output
+results/
+*.raw
+*.raw.tmp
+
+# KiCad
+.history/
+*-backups/
+fp-info-cache
+*.kicad_prl
+*.lck
+_autosave-*
+*.kicad_pcb-bak
+
+# Python
+__pycache__/
+*.pyc
+
+# Logs
+*.log
+
+# OS / editor
+.DS_Store
+*~
+\#*\#
+.\#*
+
+# local assistant notes
+CLAUDE.md
